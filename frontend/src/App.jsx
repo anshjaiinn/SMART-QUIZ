@@ -5,7 +5,7 @@ import Results from './Results'
 import Confetti from './Confetti'
 import './App.css'
 
-const API_BASE = 'http://localhost:8000'
+const API_BASE = 'http://localhost:8001'
 
 const LOADING_STEPS = [
   { label: 'Uploading PDF...', duration: 1500 },
